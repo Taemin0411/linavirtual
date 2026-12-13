@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "Lina Live2D",
+  "description": "Original Live2D character Lina (34 native RGBA parts) for LangCore Live2D Studio.",
+  "author": "Creator",
+  "license": "All rights reserved by creator",
+  "characters": [
+    {
+      "id": "lina",
+      "pack": "characters/lina/pack.json"
+    }
+  ]
+}

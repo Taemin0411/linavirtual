@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "lina",
+  "creator": {
+    "name": "User Original (Lina)",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 100,
+  "accent": "#7BA7E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "Creator original character (all rights reserved by creator)",
+  "i18n": {
+    "zh-CN": {
+      "name": "Lina",
+      "studioTitle": "Lina Studio",
+      "tagline": "原创角色 · 34 件",
+      "featureHint": "冰蓝长发与星辰水手卫衣：支持眨眼、AIUEO口型同步、星星眼与头身物理摆动",
+      "keywords": "Lina 莉娜 原创 live2d switch character"
+    },
+    "zh-TW": {
+      "name": "Lina",
+      "studioTitle": "Lina Studio",
+      "tagline": "原創角色 · 34 件",
+      "featureHint": "冰藍長髮與星辰水手衛衣：支援眨眼、AIUEO口型同步、星星眼與頭身物理擺動",
+      "keywords": "Lina 莉娜 原創 live2d switch character"
+    },
+    "en": {
+      "name": "Lina",
+      "studioTitle": "Lina Studio",
+      "tagline": "Original Character · 34 Parts",
+      "featureHint": "Icy-blue hair & starry sailor hoodie: blinking, AIUEO lip sync, starry eyes, and full hair/sleeve physics",
+      "keywords": "Lina original live2d switch character"
+    },
+    "ja": {
+      "name": "Lina",
+      "studioTitle": "Lina Studio",
+      "tagline": "オリジナルキャラ · 34パーツ",
+      "featureHint": "アイスブルーの長髪と星柄セーラーパーカー：まばたき・口パク・星目・髪揺れに対応",
+      "keywords": "Lina リナ オリジナル live2d switch character"
+    },
+    "ko": {
+      "name": "Lina",
+      "studioTitle": "Lina Studio",
+      "tagline": "오리지널 캐릭터 · 34파츠",
+      "featureHint": "아이스블루 롱헤어와 별 세일러 후드: 눈 깜빡임, 립싱크, 별눈, 머리카락/소매 물리 지원",
+      "keywords": "Lina 리나 오리지널 live2d switch character"
+    }
+  }
+}
